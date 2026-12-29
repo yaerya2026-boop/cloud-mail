@@ -8,11 +8,11 @@ enabled = true
 [[d1_databases]]
 binding = "db"
 database_name = "cloud-mail"
-database_id = "${D1_DATABASE_ID}"
+database_id = "2cd22b46-fac2-47c9-adc4-7847fbe497e2"
 
 [[kv_namespaces]]
 binding = "kv"
-id = "${KV_NAMESPACE_ID}"
+id = "4509117880974fc9b6c00ef91559dce4"
 
 [[r2_buckets]]
 binding = "r2"
